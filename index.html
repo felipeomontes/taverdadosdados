@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taverna dos Dados - Rolador de RPG</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header class="header-rpg">
+        <h1>Taverna dos Dados</h1>
+        <p>A sorte acompanha os audazes!</p>
+        <div id="roll-counter" class="roll-counter">Total de Rolagens: 0</div>
+    </header>
+
+    <main class="main-content">
+        <section class="dice-selector">
+            <button class="roll-btn" data-sides="4">Rolar D4</button>
+            <button class="roll-btn" data-sides="6">Rolar D6</button>
+            <button class="roll-btn" data-sides="8">Rolar D8</button>
+            <button class="roll-btn" data-sides="10">Rolar D10</button>
+            <button class="roll-btn" data-sides="12">Rolar D12</button>
+            <button class="roll-btn" data-sides="20">Rolar D20</button>
+            <button class="roll-btn" data-sides="100">Rolar D100</button>
+        </section>
+
+        <section class="dice-area">
+            <div id="dice" class="dice">
+                ?
+            </div>
+            <div id="result-text" class="result-text">
+                Clique em um dado para começar.
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-rpg">
+        <p>© 2025 - Forjado pelo destino e código.</p>
+    </footer>
+
+    <audio id="diceRollSound" src="URL_DO_SEU_SOM_AQUI.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
